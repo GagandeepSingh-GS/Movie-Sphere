@@ -38,13 +38,22 @@ The application features a modern dark-blue cinematic interface designed to prov
 
 Explore movie details and discover similar movies through the recommendation system.
 
-"Movie Search and Recommendations" (https://github.com/GagandeepSingh-GS/Movie-Sphere/blob/06245a48f68d03bfd774a610f3623284ca649a14/Movie%20Project%20image%201.png)
+![Movie Project image 1](https://github.com/GagandeepSingh-GS/Movie-Sphere/blob/main/Movie%20Project%20image%201.png?raw=true)
+
+![Movie Project image 3](https://github.com/GagandeepSingh-GS/Movie-Sphere/blob/main/Movie%20Project%20image%203.png?raw=true)
+
+
+
 
 2. Franchise-Based Exploration
 
 Browse popular movie franchises and explore their collections with movie posters, release years, and ratings.
 
-"Franchise-Based Exploration" (https://github.com/GagandeepSingh-GS/Movie-Sphere/blob/main/Movie%20Project%20image%202.png)
+![Movie Project image 4](https://github.com/GagandeepSingh-GS/Movie-Sphere/blob/main/Movie%20Project%20image%204.png?raw=true)
+
+![Movie Project image 2](https://github.com/GagandeepSingh-GS/Movie-Sphere/blob/main/Movie%20Project%20image%202.png?raw=true)
+
+
 
 3. Genre-Based Exploration and Movie Collection
 
