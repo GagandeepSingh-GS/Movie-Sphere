@@ -59,7 +59,7 @@ Browse popular movie franchises and explore their collections with movie posters
 
 Explore movies by genre and browse the available movie collection directly through the application interface.
 
-"Genre-Based Exploration and Movie Collection" (https://github.com/GagandeepSingh-GS/Movie-Sphere/blob/main/Movie%20Project%20image%203.png)
+![Movie Project image 5](https://github.com/GagandeepSingh-GS/Movie-Sphere/blob/main/Movie%20Project%20image%205.png?raw=true)
 
 ---
 
